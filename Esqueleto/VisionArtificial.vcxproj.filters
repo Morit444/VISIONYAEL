@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Modelo">
+      <UniqueIdentifier>{c215591e-1aee-45a9-bace-5d2af5d5d761}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vista">
+      <UniqueIdentifier>{491a1ba7-bd09-41ad-b591-95eeb023eaa7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Controlador">
+      <UniqueIdentifier>{5df9787d-0080-4d23-8e42-258b09cca728}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="data">
+      <UniqueIdentifier>{1a1690b5-08c6-4ac9-b81d-58a6b7b2cd03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="docs">
+      <UniqueIdentifier>{17d58776-3744-4932-a8be-4e089b1aff67}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Form1.cpp">
+      <Filter>Vista</Filter>
+    </ClCompile>
+    <ClCompile Include="DataManager.cpp">
+      <Filter>Modelo</Filter>
+    </ClCompile>
+    <ClCompile Include="MainController.cpp">
+      <Filter>Controlador</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Form1.h">
+      <Filter>Vista</Filter>
+    </ClInclude>
+    <ClInclude Include="DataManager.h">
+      <Filter>Modelo</Filter>
+    </ClInclude>
+    <ClInclude Include="MainController.h">
+      <Filter>Controlador</Filter>
+    </ClInclude>
+    <ClInclude Include="Deteccion.h">
+      <Filter>Modelo</Filter>
+    </ClInclude>
+    <ClInclude Include="Registro.h">
+      <Filter>Modelo</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
